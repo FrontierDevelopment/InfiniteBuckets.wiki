@@ -11,5 +11,5 @@ Reload config file for InfiniteBuckets
 
 ## **Permissions:**
 
+Required to use give and reload commands
 `infinitebuckets.admin`
-- Required to use give and reload commands
