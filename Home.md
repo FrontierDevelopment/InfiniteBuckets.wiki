@@ -3,7 +3,7 @@ Testing on latest version of Spigot: **1.17.1**
 
 ## **Commands:**
 
-/infinitebuckets give <player> <water|lava>
+/infinitebuckets give <player> <water | lava>
 - Give player an infinite water | lava bucket
 
 /infinitebuckets reload
