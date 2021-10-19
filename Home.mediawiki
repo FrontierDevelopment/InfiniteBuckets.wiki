@@ -1,6 +1,7 @@
-===Introducing Infinite Buckets!===
+==Introduction==
 Simple plugin to give players infinite water/lava buckets.
-Testing on latest version of Spigot: '''1.17.1'''
+
+Tested on latest version of Spigot: '''1.17.1'''
 
 == Commands ==
 
