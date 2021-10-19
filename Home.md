@@ -3,11 +3,11 @@ Testing on latest version of Spigot: **1.17.1**
 
 ## **Commands:**
 
+Give player an infinite water | lava bucket
 `/infinitebuckets give <player> <water | lava>`
-- Give player an infinite water | lava bucket
 
+Reload config file for InfiniteBuckets
 `/infinitebuckets reload`
-- Reload config file for InfiniteBuckets
 
 ## **Permissions:**
 
