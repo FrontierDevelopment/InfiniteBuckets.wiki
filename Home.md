@@ -15,11 +15,7 @@ Required to use give and reload commands:
 `infinitebuckets.admin`
 
 ## **Default Config**
-`# InfiniteBuckets Spigot Plugin!
-# Create infinite Lava and Water buckets for all your needs!
-#
-# Register the costs you want for each bucket when using /inflava or /infwater
-lava:
+`lava:
   display: "&cInfinite Lava Bucket"
   lore:
     - "&7&oLegend says this lava bucket"
