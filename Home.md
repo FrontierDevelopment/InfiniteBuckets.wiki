@@ -1,7 +1,7 @@
 Introducing Infinite Buckets! Simple plugin to give players infinite water/lava buckets.
-Testing on latest version of Spigot: 1.17.1
+Testing on latest version of Spigot: **1.17.1**
 
-Commands
+**## Commands**
 
 Give player an infinite water | lava bucket:
 `/infinitebuckets give <player> <water | lava>`
@@ -9,12 +9,13 @@ Give player an infinite water | lava bucket:
 Reload config file for InfiniteBuckets:
 `/infinitebuckets reload`
 
-Permissions
+**## Permissions**
 
 Required to use give and reload commands:
 `infinitebuckets.admin`
 
-Default Config
+**## Default Config**
+
 lava:
   display: "&cInfinite Lava Bucket"
   lore:
